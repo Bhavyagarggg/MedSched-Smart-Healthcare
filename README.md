@@ -97,7 +97,7 @@ Git
 
 Clone the repository
 
-git clone https://github.com/harshitapokhariya/MedSched-Smart-Healthcare.git
+git clone https://github.com/bhavyagarggg/MedSched-Smart-Healthcare.git
 cd MedSched-Smart-Healthcare
 
 
